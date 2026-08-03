@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<div class="hero">
+
+    <h1>Welcome to Student Management System</h1>
+
+    <p>
+        Manage student records quickly and efficiently.
+    </p>
+
+</div>
+
+<div class="dashboard-shortcuts">
+
+    <a href="/students" class="shortcut-card">
+        <h2>👨‍🎓 Students</h2>
+        <p>View and manage students</p>
+    </a>
+
+    <a href="/add-student" class="shortcut-card">
+        <h2>➕ Add Student</h2>
+        <p>Register a new student</p>
+    </a>
+
+    <a href="/dashboard" class="shortcut-card">
+        <h2>📊 Dashboard</h2>
+        <p>View statistics</p>
+    </a>
+
+    <a href="#" class="shortcut-card">
+        <h2>🤖 AI Insights</h2>
+        <p>Coming Soon</p>
+    </a>
+
+</div>
+
+{% endblock %}

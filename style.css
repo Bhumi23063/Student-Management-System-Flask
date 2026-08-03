@@ -1,0 +1,1825 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-bottom:3px solid #555;
+}
+
+header h1{
+    font-size:34px;
+    letter-spacing:1px;
+}
+
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav{
+    background:#444;
+    text-align:center;
+    padding:16px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#dcdcdc;
+}
+
+
+/* ===========================
+   HOME PAGE
+=========================== */
+
+.hero{
+    text-align:center;
+    margin-top:80px;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:24px;
+    color:#666;
+    margin-bottom:35px;
+}
+
+
+/* ===========================
+   MAIN BUTTONS
+=========================== */
+
+button{
+    background:#2d2d2d;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    font-size:17px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#111;
+}
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:96%;
+    max-width:1650px;
+    margin:35px auto;
+    background:white;
+    padding:35px;
+    border-radius:8px;
+    border:1px solid #d8d8d8;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:42px;
+    color:#222;
+}
+
+
+/* ===========================
+   FORM
+=========================== */
+
+label{
+    display:block;
+    margin-top:18px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    border:1px solid #bbb;
+    border-radius:4px;
+    font-size:16px;
+    background:white;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border:1px solid #444;
+}
+
+/* ===========================
+   FORM HEADINGS
+=========================== */
+
+form h3{
+
+    margin-top:35px;
+    margin-bottom:20px;
+
+    color:#222;
+
+    border-left:5px solid #444;
+
+    padding-left:12px;
+
+    font-size:24px;
+
+}
+
+form hr{
+
+    margin:35px 0;
+
+    border:none;
+
+    border-top:1px solid #ddd;
+
+}
+
+form button{
+
+    width:100%;
+    margin-top:30px;
+
+}
+
+
+/* ===========================
+   TABLE
+=========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+
+    padding:10px;
+
+    font-size:16px;
+
+}
+
+table td{
+
+    border:1px solid #ddd;
+
+    padding:8px;
+
+    text-align:center;
+
+    font-size:15px;
+
+}
+
+table tr:nth-child(even){
+    background:#f7f7f7;
+}
+
+table tr:hover{
+    background:#ececec;
+}
+
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+
+.edit-btn{
+    background:#555;
+    color:white;
+    border:none;
+    padding:8px 18px;
+    border-radius:4px;
+    cursor:pointer;
+    margin-right:8px;
+    transition:.3s;
+}
+
+.edit-btn:hover{
+    background:#333;
+}
+
+.delete-btn{
+    background:#222;
+    color:white;
+    border:none;
+    padding:8px 18px;
+    border-radius:4px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.delete-btn:hover{
+    background:#000;
+}
+
+
+/* ===========================
+   LINKS INSIDE TABLE
+=========================== */
+
+table a{
+    text-decoration:none;
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:20px;
+    }
+
+    .container{
+        width:98%;
+        padding:20px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+
+.search-box{
+    margin-bottom:25px;
+}
+
+.search-box form{
+    display:flex;
+    gap:10px;
+}
+
+.search-box input{
+    flex:1;
+}
+
+.search-box button{
+    width:160px;
+}
+
+@media(max-width:700px){
+
+    .search-box form{
+        flex-direction:column;
+    }
+
+    .search-box button{
+        width:100%;
+    }
+
+}
+
+/* ===========================
+   PROFILE PAGE
+=========================== */
+
+.view-btn{
+    background:#666;
+    color:white;
+    border:none;
+    padding:8px 18px;
+    border-radius:4px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.view-btn:hover{
+    background:#444;
+}
+
+.container table th{
+    width:220px;
+    text-align:left;
+}
+
+/* ====================================
+        STUDENT PROFILE
+==================================== */
+
+.profile-container{
+
+    width:95%;
+    max-width:1500px;
+    margin:40px auto;
+
+}
+
+.profile-title{
+
+    text-align:center;
+    font-size:42px;
+    margin-bottom:35px;
+    color:#222;
+
+}
+
+.profile-card{
+
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+
+}
+
+.profile-left{
+
+    width:30%;
+    background:#2f2f2f;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.avatar{
+
+    width:140px;
+    height:140px;
+
+    border-radius:50%;
+
+    background:white;
+    color:#2f2f2f;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:60px;
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.profile-left h2{
+
+    margin-bottom:10px;
+
+}
+
+.profile-left p{
+
+    margin:5px;
+    color:#ddd;
+
+}
+
+.profile-right{
+
+    width:70%;
+    padding:40px;
+
+}
+
+.info-box h3{
+
+    margin-bottom:30px;
+    font-size:28px;
+
+}
+
+.info-row{
+
+    display:flex;
+    justify-content:space-between;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #ddd;
+
+    font-size:18px;
+
+}
+
+.info-row span:first-child{
+
+    font-weight:bold;
+
+}
+
+.cards{
+
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.feature-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.feature-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.back-btn{
+
+    margin-top:35px;
+
+    text-align:center;
+
+}
+
+.back-btn button{
+
+    width:250px;
+
+}
+
+@media(max-width:900px){
+
+.profile-card{
+
+    flex-direction:column;
+
+}
+
+.profile-left{
+
+    width:100%;
+
+}
+
+.profile-right{
+
+    width:100%;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+/* ==========================
+   DASHBOARD SHORTCUTS
+========================== */
+
+.dashboard-shortcuts{
+
+    width:90%;
+    max-width:1400px;
+
+    margin:50px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.shortcut-card{
+
+    text-decoration:none;
+
+    color:#333;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    text-align:center;
+
+}
+
+.shortcut-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.shortcut-card h2{
+
+    margin-bottom:15px;
+
+}
+
+.shortcut-card p{
+
+    color:#777;
+
+}
+
+@media(max-width:900px){
+
+.dashboard-shortcuts{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.dashboard-shortcuts{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+footer{
+
+    background:#2b2b2b;
+
+    color:#ddd;
+
+    margin-top:60px;
+
+    padding:40px 20px;
+
+}
+
+.footer-content{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.footer-content h2{
+
+    color:white;
+
+    margin-bottom:12px;
+
+}
+
+.footer-content p{
+
+    margin:10px 0;
+
+    color:#cfcfcf;
+
+}
+
+footer hr{
+
+    margin:25px auto;
+
+    width:70%;
+
+    border:0;
+
+    border-top:1px solid #555;
+
+}
+
+/* =================================
+        ACTION DROPDOWN MENU
+================================= */
+
+.menu-btn{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    background:#2d2d2d;
+
+    color:white;
+
+    font-size:24px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.menu-btn:hover{
+
+    background:#111;
+
+}
+
+.dropdown{
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+.dropdown-content{
+
+    display:none;
+
+    position:absolute;
+
+    right:0;
+
+    min-width:140px;
+
+    background:white;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+    border-radius:6px;
+
+    overflow:hidden;
+
+    z-index:100;
+
+}
+
+.dropdown-content a{
+
+    display:block;
+
+    padding:12px;
+
+    color:#333;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+}
+
+.dropdown-content a:hover{
+
+    background:#efefef;
+
+}
+
+.dropdown:hover .dropdown-content{
+
+    display:block;
+
+}
+
+/* ==========================
+   PAGE HEADER
+========================== */
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.page-header h2{
+
+    margin:0;
+
+}
+
+.add-btn{
+
+    background:#2d2d2d;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.add-btn:hover{
+
+    background:#111;
+
+}
+
+@media(max-width:700px){
+
+.page-header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+}
+
+/* ==========================
+   FILTER BOX
+========================== */
+
+/* ==========================
+   FILTER + SORT
+========================== */
+
+.filter-sort-box{
+
+    margin-bottom:25px;
+
+}
+
+.filter-sort-box form{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+}
+
+.filter-sort-box select{
+
+    width:220px;
+
+    padding:11px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+    font-size:15px;
+
+}
+
+.filter-sort-box button{
+
+    width:130px;
+
+    margin-top:0;
+
+}
+
+@media(max-width:900px){
+
+.filter-sort-box form{
+
+    flex-direction:column;
+
+    align-items:stretch;
+
+}
+
+.filter-sort-box select,
+.filter-sort-box button{
+
+    width:100%;
+
+}
+
+}
+
+/* ==========================
+        PAGINATION
+========================== */
+
+.pagination{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin:40px 0;
+
+    flex-wrap:wrap;
+
+}
+
+.pagination a{
+
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    background:#444;
+
+    color:white;
+
+    border-radius:5px;
+
+    transition:.3s;
+
+}
+
+.pagination a:hover{
+
+    background:#444;
+
+}
+
+.active-page{
+
+    padding:10px 18px;
+
+    background:black;
+
+    color:white;
+
+    border-radius:5px;
+
+    font-weight:bold;
+
+}
+
+/* ==========================
+   PAGE HEADER
+========================== */
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.header-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.add-btn{
+
+    background:#2d2d2d;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.add-btn:hover{
+
+    background:#111;
+
+}
+
+.export-btn{
+
+    background:#4a4a4a;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.export-btn:hover{
+
+    background:#2f2f2f;
+
+}
+
+.pdf-btn{
+
+    background:#7a7a7a;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.pdf-btn:hover{
+
+    background:#111;
+
+}
+
+/* ===========================
+   Dashboard
+=========================== */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    color:#555;
+
+    margin-bottom:15px;
+
+}
+
+.card h1{
+
+    font-size:40px;
+
+    color:#0d6efd;
+
+}
+
+/* =============================
+Student Profile
+============================= */
+
+.profile-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.profile-header{
+
+    text-align:center;
+
+}
+
+.profile-image{
+
+    width:140px;
+
+    height:140px;
+
+    border-radius:50%;
+
+    margin-bottom:15px;
+
+}
+
+.dept-badge{
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:8px 20px;
+
+    border-radius:20px;
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    font-weight:bold;
+
+}
+
+.profile-section{
+
+    margin-top:20px;
+
+}
+
+.profile-section h3{
+
+    color:#0d6efd;
+
+    margin-bottom:15px;
+
+}
+
+.profile-section p{
+
+    font-size:17px;
+
+    line-height:32px;
+
+}
+
+/* ===========================
+   Student Profile
+=========================== */
+
+.profile-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.profile-details h2{
+
+    margin:0;
+
+    font-size:34px;
+
+}
+
+.profile-details p{
+
+    margin:10px 0;
+
+    font-size:20px;
+
+    color:#666;
+
+}
+
+.profile-image{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #e6e6e6;
+
+}
+
+.dept-badge{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 20px;
+
+    border-radius:30px;
+
+    margin-top:10px;
+
+    font-weight:bold;
+
+}
+
+.info-card{
+
+    background:white;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+
+}
+
+.info-card h3{
+
+    margin-bottom:20px;
+
+    color:#2563eb;
+
+}
+
+.profile-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.profile-table td{
+
+    text-align:left;
+
+    padding:14px 20px;
+
+    font-size:19px;
+
+}
+
+.profile-table td:first-child{
+
+    width:220px;
+
+    font-weight:bold;
+
+}
+
+.profile-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.profile-details h2{
+
+    margin:0;
+
+    font-size:42px;
+
+}
+
+.profile-details p{
+
+    margin:8px 0;
+
+    font-size:24px;
+
+    color:#555;
+
+}
+
+.dept-badge{
+
+    margin-top:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 22px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+}
+
+.profile-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.profile-table th{
+
+    width:220px;
+
+    text-align:left;
+
+    padding:14px 20px;
+
+    font-size:19px;
+
+    background:#f7f7f7;
+
+}
+
+.profile-table tr{
+
+    border-bottom:1px solid #ececec;
+
+}
+
+.info-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+}
+
+.info-card h3{
+
+    margin-bottom:18px;
+
+    color:#2563eb;
+
+}
+
+.profile-image{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #ddd;
+
+    flex-shrink:0;
+
+}
+
+.profile-image{
+
+    width:160px;
+    height:160px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #e8e8e8;
+
+}
+
+.profile-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    gap:8px;
+
+}
+
+.profile-details h2{
+
+    margin:0;
+
+    font-size:40px;
+
+}
+
+.dept-badge{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:6px 16px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.dept-badge{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 22px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+    margin-top:8px;
+
+}
+
+.info-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.info-card h3{
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+.profile-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.profile-table tr{
+
+    border-bottom:1px solid #e8e8e8;
+
+}
+
+.profile-table th{
+
+    width:250px;
+
+    text-align:left;
+
+    padding:15px;
+
+    background:#f7f7f7;
+
+    font-size:18px;
+
+}
+
+.profile-table td{
+
+    padding:15px;
+
+    text-align:left;
+
+    font-size:18px;
+
+}
+
+/* ============================= */
+/* STUDENT PROFILE PAGE */
+/* ============================= */
+
+.profile-card{
+
+    width:95%;
+    max-width:1000px;
+
+    margin:30px auto;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:30px 40px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+
+}
+
+.profile-left{
+
+    width:220px;
+    height:260px;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+    flex-shrink:0;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+    background:#f5f5f5;
+
+}
+
+.profile-image{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    border:none;
+
+    border-radius:0;
+
+}
+
+.profile-right{
+
+    flex:1;
+
+}
+
+.profile-right h1{
+
+    margin:0;
+
+    font-size:38px;
+
+    color:#222;
+
+}
+
+.usn{
+
+    margin-top:8px;
+
+    color:#666;
+
+    font-size:20px;
+
+}
+
+.badge-row{
+
+    margin-top:18px;
+
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+}
+
+.dept-badge{
+
+    background:#333;
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:25px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+/* ============================= */
+
+.info-card{
+
+    width:95%;
+
+    max-width:1000px;
+
+    margin:25px auto;
+
+    background:white;
+
+    border-radius:18px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+
+    overflow:hidden;
+
+}
+
+.info-card h2{
+
+    margin:0;
+
+    padding:18px 25px;
+
+    background: #333;
+
+    color:white;
+
+    font-size:24px;
+
+}
+
+/* ============================= */
+
+.profile-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.profile-table th{
+
+    width:260px;
+
+    text-align:left;
+
+    background:#f5f7fb;
+
+    padding:18px;
+
+    font-size:17px;
+
+    color:#333;
+
+    border-bottom:1px solid #e5e5e5;
+
+}
+
+.profile-table td{
+
+    padding:18px;
+
+    font-size:17px;
+
+    border-bottom:1px solid #e5e5e5;
+
+    color:#555;
+
+}
+
+.profile-table tr:hover{
+
+    background:#fafafa;
+
+}
+
+/* ============================= */
+
+.profile-table a{
+
+    color:#333;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.profile-table a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ============================= */
+
+.profile-buttons{
+
+    text-align:center;
+
+    margin:35px 0;
+
+}
+
+.profile-buttons button{
+
+    margin:10px;
+
+}
+
+/* ============================= */
+/* MOBILE RESPONSIVE */
+/* ============================= */
+
+@media(max-width:768px){
+
+.profile-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.profile-left{
+
+    width:240px;
+    height:240px;
+
+    flex-shrink:0;
+
+    overflow:hidden;
+
+    border-radius:15px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+
+}
+
+
+.profile-right{
+
+    text-align:center;
+
+}
+
+.badge-row{
+
+    justify-content:center;
+
+}
+
+.profile-table th{
+
+    width:150px;
+
+    font-size:15px;
+
+}
+
+.profile-table td{
+
+    font-size:15px;
+
+}
+
+.profile-right h1{
+
+    font-size:30px;
+
+}
+
+}

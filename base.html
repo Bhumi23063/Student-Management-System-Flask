@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Student Management System{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Student Management System</h1>
+
+</header>
+
+<nav>
+
+    <a href="/">Home</a>
+
+    <a href="/students">Students</a>
+
+    <a href="/dashboard">Dashboard</a>
+
+    <a href="/about">About</a>
+
+    <a href="/contact">Contact</a>
+
+</nav>
+
+{% block content %}
+{% endblock %}
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>Student Management System</h2>
+
+        <p>
+            Managing Student Records with AI & Data Analytics
+        </p>
+
+        <hr>
+
+        <p>
+            Developed by <strong>Bhumika G</strong>
+        </p>
+
+        <p>
+            © 2026 AI Student Success Platform | All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>

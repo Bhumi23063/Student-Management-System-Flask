@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h2 style="text-align:center;margin-bottom:30px;">
+        📊 Student Statistics Dashboard
+    </h2>
+
+    <div class="dashboard-cards">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <h1>{{ total_students }}</h1>
+        </div>
+
+        <div class="card">
+            <h3>Departments</h3>
+            <h1>{{ total_departments }}</h1>
+        </div>
+
+        <div class="card">
+            <h3>Male Students</h3>
+            <h1>{{ male_students }}</h1>
+        </div>
+
+        <div class="card">
+            <h3>Female Students</h3>
+            <h1>{{ female_students }}</h1>
+        </div>
+
+        <div class="card">
+            <h3>Other</h3>
+            <h1>{{ other_students }}</h1>
+        </div>
+
+        <div class="card">
+            <h3>Final Year Students</h3>
+            <h1>{{ final_year_students }}</h1>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <h2>Department-wise Students</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Department</th>
+                <th>No. of Students</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for dept in department_stats %}
+
+            <tr>
+
+                <td>{{ dept[0] }}</td>
+
+                <td>{{ dept[1] }}</td>
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+{% endblock %}

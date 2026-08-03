@@ -1,0 +1,252 @@
+{% extends "base.html" %}
+
+{% block title %}
+Students
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="page-header">
+
+    <h2>Students List</h2>
+
+    <div class="header-buttons">
+
+        <a href="/add-student">
+            <button class="add-btn">
+                + Add New Student
+            </button>
+        </a>
+
+        <a href="/export-csv">
+            <button class="export-btn">
+                ⬇ Export CSV
+            </button>
+        </a>
+
+        <a href="/export-pdf">
+            <button class="pdf-btn">
+                📄 Export PDF
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+
+        <form action="/students" method="GET">
+
+            <input
+                type="text"
+                name="search"
+                placeholder="Search by Name, USN, Department, Semester, City..."
+                value="{{ search }}">
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="filter-sort-box">
+
+    <form method="GET" action="/students">
+
+        <input
+            type="hidden"
+            name="search"
+            value="{{ search }}">
+
+        <!-- Department -->
+
+        <select name="department">
+
+            <option value="">All Departments</option>
+
+            <option value="AIML" {% if department=="AIML" %}selected{% endif %}>AIML</option>
+            <option value="CSE" {% if department=="CSE" %}selected{% endif %}>CSE</option>
+            <option value="ISE" {% if department=="ISE" %}selected{% endif %}>ISE</option>
+            <option value="ECE" {% if department=="ECE" %}selected{% endif %}>ECE</option>
+            <option value="EEE" {% if department=="EEE" %}selected{% endif %}>EEE</option>
+            <option value="ME" {% if department=="ME" %}selected{% endif %}>ME</option>
+            <option value="CV" {% if department=="CV" %}selected{% endif %}>CV</option>
+
+        </select>
+
+        <!-- Sort -->
+
+        <select name="sort">
+
+            <option value="">Sort By</option>
+
+            <option value="name"
+            {% if sort=="name" %}selected{% endif %}>
+            Name (A-Z)
+            </option>
+
+            <option value="semester"
+            {% if sort=="semester" %}selected{% endif %}>
+            Semester
+            </option>
+
+            <option value="department"
+            {% if sort=="department" %}selected{% endif %}>
+            Department
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Apply
+        </button>
+
+    </form>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>S.No</th>
+                <th>Name</th>
+                <th>USN</th>
+                <th>Department</th>
+                <th>Semester</th>
+                <th>Section</th>
+                <th>City</th>
+                <th>Phone</th>
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% if students %}
+
+            {% for student in students %}
+
+            <tr>
+
+                <td>{{ loop.index }}</td>
+
+                <td>{{ student[1] }}</td>
+
+                <td>{{ student[2] }}</td>
+
+                <td>{{ student[12] }}</td>
+
+                <td>{{ student[13] }}</td>
+
+                <td>{{ student[14] }}</td>
+
+                <td>{{ student[9] }}</td>
+
+                <td>{{ student[7] }}</td>
+
+                <td>
+
+                <div class="dropdown">
+
+                    <button class="menu-btn">
+                        &#8942;
+                    </button>
+
+                    <div class="dropdown-content">
+
+                        <a href="/student-profile/{{ student[0] }}">
+                            View
+                        </a>
+
+                        <a href="/edit-student/{{ student[0] }}">
+                            Edit
+                        </a>
+
+                        <a
+                        href="/delete-student/{{ student[0] }}"
+                        onclick="return confirm('Delete this student?')">
+
+                            Delete
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </td>
+
+            </tr>
+
+            {% endfor %}
+
+        {% else %}
+
+            <tr>
+
+                <td colspan="9">
+
+                    No Students Found.
+
+                </td>
+
+            </tr>
+
+        {% endif %}
+
+        </tbody>
+
+        <div class="pagination">
+
+        {% if page > 1 %}
+
+        <a href="/students?page={{ page-1 }}&search={{ search }}&department={{ department }}&sort={{ sort }}">
+            ◀ Previous
+        </a>
+
+        {% endif %}
+
+        {% for p in range(1, total_pages+1) %}
+
+            {% if p == page %}
+
+                <span class="active-page">{{ p }}</span>
+
+            {% else %}
+
+                <a href="/students?page={{ p }}&search={{ search }}&department={{ department }}&sort={{ sort }}">
+                    {{ p }}
+                </a>
+
+            {% endif %}
+
+        {% endfor %}
+
+        {% if page < total_pages %}
+
+        <a href="/students?page={{ page+1 }}&search={{ search }}&department={{ department }}&sort={{ sort }}">
+            Next ▶
+        </a>
+
+        {% endif %}
+
+    </div>
+
+    </table>
+
+    <br>
+
+</div>
+
+{% endblock %}
