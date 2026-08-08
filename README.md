@@ -124,26 +124,6 @@ Student-Management-System-Flask/
 
 ---
 
-## 📸 Screenshots
-
-### Home Page
-
-![Home Page](screenshots/home.png)
-
-### Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
-### Student Management
-
-![Student Management](screenshots/students.png)
-
-### Student Profile
-
-![Student Profile](screenshots/student-profile.png)
-
----
-
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the repository
